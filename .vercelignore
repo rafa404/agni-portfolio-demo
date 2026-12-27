@@ -1,0 +1,13 @@
+# Deployment is from dist only. These paths never belong to the static upload.
+.git/
+.vercel/
+.env*
+site/
+docs/
+*.md
+*.php
+*.sql
+*.py
+*.zip
+*.log
+*.bak

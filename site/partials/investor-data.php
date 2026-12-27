@@ -1,0 +1,211 @@
+<?php
+// Investor area data source.
+// Keep investor document labels, categories, and link targets together here.
+
+$investorDocuments = [
+  [
+    'number' => 1,
+    'title' => 'Corporate Brief',
+    'category' => 'Corporate Information',
+    'summary' => 'Sample directory entry. No financial documents are hosted.',
+    'href' => 'corporate-brief.php',
+    'action' => 'Open',
+    'icon' => 'bi-building-check',
+  ],
+  [
+    'number' => 2,
+    'title' => 'Board of Directors',
+    'category' => 'Corporate Information',
+    'summary' => 'Sample directory entry. No financial documents are hosted.',
+    'href' => '',
+    'action' => 'Unavailable in demo',
+    'icon' => 'bi-people',
+  ],
+  [
+    'number' => 3,
+    'title' => 'Directors Report',
+    'category' => 'Reports',
+    'summary' => 'Sample directory entry. No financial documents are hosted.',
+    'href' => '',
+    'action' => 'Unavailable in demo',
+    'icon' => 'bi-file-earmark-text',
+  ],
+  [
+    'number' => 4,
+    'title' => 'Reporting Diagram',
+    'category' => 'Reports',
+    'summary' => 'Sample directory entry. No financial documents are hosted.',
+    'href' => '',
+    'action' => 'Prepared',
+    'icon' => 'bi-diagram-3',
+  ],
+  [
+    'number' => 5,
+    'title' => 'TOR Of Audit Committee',
+    'category' => 'Governance',
+    'summary' => 'Sample directory entry. No financial documents are hosted.',
+    'href' => '',
+    'action' => 'Unavailable in demo',
+    'icon' => 'bi-shield-check',
+  ],
+  [
+    'number' => 6,
+    'title' => 'TOR Of NRC Committee',
+    'category' => 'Governance',
+    'summary' => 'Sample directory entry. No financial documents are hosted.',
+    'href' => '',
+    'action' => 'Unavailable in demo',
+    'icon' => 'bi-clipboard-check',
+  ],
+  [
+    'number' => 7,
+    'title' => "Management's Discussion & Analysis",
+    'category' => 'Reports',
+    'summary' => 'Sample directory entry. No financial documents are hosted.',
+    'href' => '',
+    'action' => 'Unavailable in demo',
+    'icon' => 'bi-file-earmark-bar-graph',
+  ],
+  [
+    'number' => 8,
+    'title' => 'Financial Highlights',
+    'category' => 'Financials',
+    'summary' => 'Sample directory entry. No financial documents are hosted.',
+    'href' => '',
+    'action' => 'Unavailable in demo',
+    'icon' => 'bi-graph-up-arrow',
+  ],
+  [
+    'number' => 9,
+    'title' => 'Credit Rating Report',
+    'category' => 'Financials',
+    'summary' => 'Sample directory entry. No financial documents are hosted.',
+    'href' => '',
+    'action' => 'Unavailable in demo',
+    'icon' => 'bi-award',
+  ],
+  [
+    'number' => 10,
+    'title' => 'CG Compliance Status',
+    'category' => 'Governance',
+    'summary' => 'Sample directory entry. No financial documents are hosted.',
+    'href' => '',
+    'action' => 'Unavailable in demo',
+    'icon' => 'bi-check2-square',
+  ],
+  [
+    'number' => 11,
+    'title' => 'বিএসইসির ওয়েব সাইট লিংক',
+    'category' => 'Bangla Documents',
+    'summary' => 'Sample directory entry. No financial documents are hosted.',
+    'href' => '',
+    'action' => 'Unavailable in demo',
+    'icon' => 'bi-link-45deg',
+  ],
+  [
+    'number' => 12,
+    'title' => 'ডিএসসির ওয়েব সাইট Agni Page লিংক',
+    'category' => 'Bangla Documents',
+    'summary' => 'Sample directory entry. No financial documents are hosted.',
+    'href' => '',
+    'action' => 'Unavailable in demo',
+    'icon' => 'bi-box-arrow-up-right',
+  ],
+  [
+    'number' => 13,
+    'title' => 'সিএসসির ওয়েব সাইট Agni Page লিংক',
+    'category' => 'Bangla Documents',
+    'summary' => 'Sample directory entry. No financial documents are hosted.',
+    'href' => '',
+    'action' => 'Unavailable in demo',
+    'icon' => 'bi-box-arrow-up-right',
+  ],
+  [
+    'number' => 14,
+    'title' => 'Shareholding Report',
+    'category' => 'Financials',
+    'summary' => 'Sample directory entry. No financial documents are hosted.',
+    'href' => '',
+    'action' => 'Unavailable in demo',
+    'icon' => 'bi-pie-chart',
+  ],
+  [
+    'number' => 15,
+    'title' => 'Dividend Distribution Policy',
+    'category' => 'Governance',
+    'summary' => 'Sample directory entry. No financial documents are hosted.',
+    'href' => '',
+    'action' => 'Unavailable in demo',
+    'icon' => 'bi-journal-check',
+  ],
+  [
+    'number' => 16,
+    'title' => 'Unpaid/Unclaimed Dividend Notice',
+    'category' => 'Notices',
+    'summary' => 'Sample directory entry. No financial documents are hosted.',
+    'href' => '',
+    'action' => 'Unavailable in demo',
+    'icon' => 'bi-megaphone',
+  ],
+  [
+    'number' => 17,
+    'title' => 'List of Unpaid/Unclaimed Dividend',
+    'category' => 'Notices',
+    'summary' => 'Sample directory entry. No financial documents are hosted.',
+    'href' => '',
+    'action' => 'Unavailable in demo',
+    'icon' => 'bi-list-check',
+  ],
+  [
+    'number' => 18,
+    'title' => 'Dividend Compliance Report',
+    'category' => 'Financials',
+    'summary' => 'Sample directory entry. No financial documents are hosted.',
+    'href' => '',
+    'action' => 'Unavailable in demo',
+    'icon' => 'bi-file-earmark-spreadsheet',
+  ],
+  [
+    'number' => 19,
+    'title' => 'Annual Report, Financial Statement, PSI and Others',
+    'category' => 'Reports',
+    'summary' => 'Sample directory entry. No financial documents are hosted.',
+    'href' => 'financial-history.php',
+    'action' => 'View',
+    'icon' => 'bi-archive',
+  ],
+  [
+    'number' => 20,
+    'title' => 'Principles of Disclosure of MI and PSI',
+    'category' => 'Governance',
+    'summary' => 'Sample directory entry. No financial documents are hosted.',
+    'href' => '',
+    'action' => 'Unavailable in demo',
+    'icon' => 'bi-file-lock',
+  ],
+];
+
+// Fictional figures for the layout, unrelated to company filings.
+$corporateStats = [
+  ['label' => 'Example locations', 'value' => '3', 'note' => 'Fictional data'],
+  ['label' => 'Demo teams', 'value' => '4', 'note' => 'Sample count'],
+  ['label' => 'Example services', 'value' => '6', 'note' => 'Illustration only'],
+];
+$corporateTimeline = [
+  ['date' => 'Year 1', 'title' => 'Pilot', 'text' => 'The example team connects its first site.'],
+  ['date' => 'Year 2', 'title' => 'Expansion', 'text' => 'The demonstration adds two example locations.'],
+];
+$corporateDirectors = [];
+foreach (range(1, 7) as $number) {
+  $corporateDirectors[] = ['name' => 'Example Member ' . $number, 'title' => 'Sample board seat', 'meta' => 'Fictional entry'];
+}
+$corporateFacts = [
+  ['label' => 'Profile', 'value' => 'Portfolio demonstration'],
+  ['label' => 'Data', 'value' => 'Fictional figures for layout review'],
+];
+$shareholdingComposition = [
+  ['label' => 'Example group A', 'value' => 50],
+  ['label' => 'Example group B', 'value' => 35],
+  ['label' => 'Example group C', 'value' => 15],
+];
+$investorContacts = [['label' => 'Inquiries', 'value' => 'Unavailable in the demo']];
